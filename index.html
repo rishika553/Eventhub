@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EventEase - Event Management</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- FontAwesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<!-- AOS CSS -->
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<!-- Custom CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">EventEase</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-primary" href="#register">Register/Login</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero d-flex align-items-center" style="height:100vh; background: url('tech.jpg') center/cover no-repeat;">
+  <div class="container text-center text-white" data-aos="fade-up">
+    <h1 class="display-4 fw-bold">Discover and Manage Events Effortlessly</h1>
+    <p class="lead my-4">Find events near you, register, or create your own!</p>
+    <!-- Search bar -->
+    <form class="row g-2 justify-content-center mb-4" data-aos="fade-right" data-aos-delay="200">
+      <div class="col-12 col-sm-6 col-md-3">
+        <input type="text" class="form-control" placeholder="City">
+      </div>
+      <div class="col-12 col-sm-6 col-md-3">
+        <input type="date" class="form-control">
+      </div>
+      <div class="col-12 col-sm-6 col-md-3">
+        <select class="form-select">
+          <option selected>All Types</option>
+          <option>Conference</option>
+          <option>Concert</option>
+          <option>Workshop</option>
+          <option>Party</option>
+          <option>Sports</option>
+        </select>
+      </div>
+      <div class="col-12 col-sm-6 col-md-2">
+        <button type="submit" class="btn btn-warning w-100">Search</button>
+      </div>
+    </form>
+    <a href="#events" class="btn btn-success btn-lg me-2 mb-2" data-aos="zoom-in" data-aos-delay="400">
+      <i class="fas fa-calendar-day me-2"></i>Explore Events
+    </a>
+    <a href="#create-event" class="btn btn-outline-light btn-lg mb-2" data-aos="zoom-in" data-aos-delay="600">
+      <i class="fas fa-plus-circle me-2"></i>Create Event
+    </a>
+  </div>
+</section>
+
+<!-- Featured Events -->
+<section id="events" class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="mb-5" data-aos="fade-up">Featured Events</h2>
+    <div class="row g-4">
+      <div class="col-12 col-sm-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="card shadow-sm h-100">
+          <img src="bg.jpg" class="card-img-top" alt="Event">
+          <div class="card-body">
+            <h5 class="card-title">Tech Conference 2025</h5>
+            <p class="card-text"><i class="fas fa-calendar-days me-1"></i> 10 Sept | <i class="fas fa-map-marker-alt me-1"></i> New York</p>
+            <a href="#" class="btn btn-primary w-100">Register</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+        <div class="card shadow-sm h-100">
+          <img src="music.jpg" class="card-img-top" alt="Event">
+          <div class="card-body">
+            <h5 class="card-title">Music Fest</h5>
+            <p class="card-text"><i class="fas fa-calendar-days me-1"></i> 5 Oct | <i class="fas fa-map-marker-alt me-1"></i> Los Angeles</p>
+            <a href="#" class="btn btn-primary w-100">Register</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+        <div class="card shadow-sm h-100">
+          <img src="design.jpg" class="card-img-top" alt="Event">
+          <div class="card-body">
+            <h5 class="card-title">Design Workshop</h5>
+            <p class="card-text"><i class="fas fa-calendar-days me-1"></i> 22 Nov | <i class="fas fa-map-marker-alt me-1"></i> Chicago</p>
+            <a href="#" class="btn btn-primary w-100">Register</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-md-3" data-aos="fade-up" data-aos-delay="400">
+        <div class="card shadow-sm h-100">
+          <img src="party.jpg" class="card-img-top" alt="Event">
+          <div class="card-body">
+            <h5 class="card-title">Party</h5>
+            <p class="card-text"><i class="fas fa-calendar-days me-1"></i> 15 Dec | <i class="fas fa-map-marker-alt me-1"></i> Miami</p>
+            <a href="#" class="btn btn-primary w-100">Register</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- How It Works -->
+<section id="how-it-works" class="py-5">
+  <div class="container text-center">
+    <h2 class="mb-5" data-aos="fade-up">How It Works</h2>
+    <div class="row g-4">
+      <div class="col-12 col-md-4" data-aos="flip-left">
+        <i class="fas fa-search fa-3x text-success mb-3"></i>
+        <h5>Browse Events</h5>
+        <p>Find events that match your interests and location.</p>
+      </div>
+      <div class="col-12 col-md-4" data-aos="flip-left" data-aos-delay="200">
+        <i class="fas fa-clipboard-check fa-3x text-success mb-3"></i>
+        <h5>Register</h5>
+        <p>Securely register for your favorite events in seconds.</p>
+      </div>
+      <div class="col-12 col-md-4" data-aos="flip-left" data-aos-delay="400">
+        <i class="fas fa-users fa-3x text-success mb-3"></i>
+        <h5>Attend</h5>
+        <p>Enjoy the event and connect with like-minded people.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Event Categories -->
+<section id="categories" class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="mb-5" data-aos="fade-up">Event Categories</h2>
+    <div class="row g-4 justify-content-center">
+      <div class="col-6 col-sm-4 col-md-2" data-aos="fade-right"><div class="card shadow-sm p-3 category-card">Conferences</div></div>
+      <div class="col-6 col-sm-4 col-md-2" data-aos="fade-right" data-aos-delay="100"><div class="card shadow-sm p-3 category-card">Concerts</div></div>
+      <div class="col-6 col-sm-4 col-md-2" data-aos="fade-right" data-aos-delay="200"><div class="card shadow-sm p-3 category-card">Workshops</div></div>
+      <div class="col-6 col-sm-4 col-md-2" data-aos="fade-right" data-aos-delay="300"><div class="card shadow-sm p-3 category-card">Parties</div></div>
+      <div class="col-6 col-sm-4 col-md-2" data-aos="fade-right" data-aos-delay="400"><div class="card shadow-sm p-3 category-card">Sports</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section id="testimonials" class="py-5">
+  <div class="container text-center">
+    <h2 class="mb-5" data-aos="fade-up">What Users Say</h2>
+    <div class="row g-4 justify-content-center">
+      <div class="col-12 col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="card shadow-sm p-4">
+          <p><i class="fas fa-quote-left me-2"></i>EventEase made organizing my corporate event effortless.</p>
+          <h6 class="mt-3 fw-bold">- Alice W.</h6>
+        </div>
+      </div>
+      <div class="col-12 col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="card shadow-sm p-4">
+          <p><i class="fas fa-quote-left me-2"></i>I found amazing concerts easily thanks to EventEase.</p>
+          <h6 class="mt-3 fw-bold">- Michael B.</h6>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter -->
+<section id="newsletter" class="py-5 bg-success text-white">
+  <div class="container text-center">
+    <h2 class="mb-4" data-aos="fade-up">Subscribe to Our Newsletter</h2>
+    <form class="row g-2 justify-content-center" data-aos="fade-up" data-aos-delay="200">
+      <div class="col-12 col-sm-6 col-md-4">
+        <input type="email" class="form-control" placeholder="Enter your email">
+      </div>
+      <div class="col-12 col-sm-4 col-md-2">
+        <button type="submit" class="btn btn-warning w-100">Subscribe</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-4">
+  <div class="container">
+    <p>&copy; 2025 EventEase. All Rights Reserved.</p>
+    <div class="mt-2">
+      <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+      <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS JS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 1000, once: true });
+</script>
+<script src="script.js"></script>
+</body>
+</html>

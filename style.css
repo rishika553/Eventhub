@@ -1,0 +1,47 @@
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+.hero {
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero {
+background : url('bg.jpg') center/cover no-repeat;
+  position: relative;
+   height: 100vh;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.category-card {
+  cursor: pointer;
+  border-radius: 12px;
+  padding: 30px;
+  font-weight: bold;
+  transition: transform 0.3s;
+  background-color: white;
+}
+
+.category-card:hover {
+  transform: translateY(-10px);
+  background: #28a745;
+  color: white;
+}
+
+.card img {
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
